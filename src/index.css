@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap');
+
+@theme {
+  --font-sans: "Tajawal", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.markdown-body h1 { @apply text-3xl font-extrabold mb-8 mt-10 text-[#1A252F] flex items-center gap-3 before:content-[''] before:w-2 before:h-8 before:bg-[#48C9B0] before:rounded-full; }
+.markdown-body h2 { @apply text-2xl font-bold mb-6 mt-8 border-b-2 border-[#E8F8F5] pb-3 text-[#2C3E50]; }
+.markdown-body h3 { @apply text-xl font-bold mb-4 mt-6 text-[#16A085]; }
+.markdown-body p { @apply my-5 leading-relaxed text-[#5D6D7E] text-lg; }
+.markdown-body ul { @apply list-none my-6 space-y-3 pr-2; }
+.markdown-body ul li { @apply relative pr-6 before:content-['•'] before:absolute before:right-0 before:text-[#48C9B0] before:font-bold; }
+.markdown-body ol { @apply list-decimal list-inside my-6 space-y-3 pr-2 text-[#5D6D7E] font-medium; }
+.markdown-body blockquote { @apply border-r-6 border-[#48C9B0] pr-6 py-4 my-8 bg-[#F4FDFB] italic rounded-l-2xl text-[#16A085] shadow-sm; }
+.markdown-body table { @apply w-full border-collapse my-10 shadow-md rounded-2xl overflow-hidden border border-[#D1F2EB]; }
+.markdown-body th { @apply bg-[#48C9B0] text-white p-5 text-right font-bold text-base border-0; }
+.markdown-body td { @apply border-b border-[#F2F4F4] p-5 text-right text-base text-[#5D6D7E] bg-white; }
+.markdown-body tr:last-child td { @apply border-b-0; }
+.markdown-body tr:nth-child(even) td { @apply bg-[#F9FEFD]; }
+
+.markdown-body pre {
+  @apply bg-[#2C3E50] text-[#ECF0F1] p-6 rounded-2xl my-8 overflow-x-auto font-mono text-sm leading-relaxed shadow-xl border-r-4 border-[#48C9B0];
+}
+.markdown-body code {
+  @apply font-mono bg-[#EBF9F6] text-[#16A085] px-2 py-1 rounded-lg text-[0.9em] border border-[#D1F2EB] font-semibold;
+}
+.markdown-body pre code {
+  @apply p-0 bg-transparent text-inherit border-0 font-normal;
+}
+
